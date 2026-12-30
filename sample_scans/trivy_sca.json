@@ -1,0 +1,16 @@
+{
+  "Results": [
+    {
+      "Target": "package-lock.json",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "GHSA-DEMO-0001",
+          "PkgName": "ui-utils",
+          "Severity": "LOW",
+          "Title": "Outdated frontend utility package",
+          "FixedVersion": "2.4.1"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "MultiToolAuditFusion"
+        }
+      },
+      "results": [
+        {
+          "ruleId": "FUSED-004",
+          "level": "error",
+          "message": {
+            "text": "SQL Query Concatenation Warning [corroborated by OWASP-ZAP, Semgrep]"
+          }
+        },
+        {
+          "ruleId": "FUSED-001",
+          "level": "warning",
+          "message": {
+            "text": "Session cookie missing HttpOnly/Secure. [corroborated by Semgrep]"
+          }
+        },
+        {
+          "ruleId": "FUSED-002",
+          "level": "warning",
+          "message": {
+            "text": "Missing Content Security Policy (CSP) [corroborated by OWASP-ZAP]"
+          }
+        },
+        {
+          "ruleId": "FUSED-003",
+          "level": "warning",
+          "message": {
+            "text": "ui-utils: Outdated frontend utility package [corroborated by Trivy]"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "scope_id": "local-web-lab",
+  "owner": "portfolio-lab-owner",
+  "authorization_reference": "replace-with-your-approval-ticket",
+  "expires_utc": "2027-12-31T23:59:59Z",
+  "targets": [
+    {"hostname": "localhost", "schemes": ["http", "https"], "max_requests": 1}
+  ],
+  "out_of_scope": ["third-party identity providers", "payment processors", "CDN control planes"]
+}

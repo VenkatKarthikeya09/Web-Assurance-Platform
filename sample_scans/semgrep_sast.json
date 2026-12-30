@@ -1,0 +1,22 @@
+{
+  "results": [
+    {
+      "check_id": "python.lang.security.audit.formatted-sql-query",
+      "path": "reporting/search.py",
+      "extra": {
+        "severity": "ERROR",
+        "message": "Dynamic SQL formatting detected.",
+        "fix": "Use parameterized query bindings."
+      }
+    },
+    {
+      "check_id": "python.flask.security.cookie-missing-httponly",
+      "path": "auth/session.py",
+      "extra": {
+        "severity": "WARNING",
+        "message": "Session cookie missing HttpOnly/Secure.",
+        "fix": "Enable Secure, HttpOnly, SameSite=Lax."
+      }
+    }
+  ]
+}

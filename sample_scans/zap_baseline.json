@@ -1,0 +1,22 @@
+{
+  "site": [
+    {
+      "alerts": [
+        {
+          "pluginid": "10038",
+          "name": "Missing Content Security Policy (CSP)",
+          "riskdesc": "Medium",
+          "uri": "edge-proxy/headers",
+          "solution": "Add CSP middleware starting in Report-Only mode."
+        },
+        {
+          "pluginid": "10020",
+          "name": "SQL Query Concatenation Warning",
+          "riskdesc": "High",
+          "uri": "reporting/search.py",
+          "solution": "Use parameterized SQL bindings."
+        }
+      ]
+    }
+  ]
+}

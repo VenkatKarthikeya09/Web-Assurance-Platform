@@ -1,0 +1,61 @@
+{
+  "raw_count": 5,
+  "fused_count": 4,
+  "deduplicated": 1,
+  "sha256_sarif": "340f19e672dd432c9bc02fe32c092b1d6b85115dae0e48b29474f88570dd0454",
+  "findings": [
+    {
+      "id": "FUSED-004",
+      "component": "reporting/search.py",
+      "category": "sql",
+      "title": "SQL Query Concatenation Warning",
+      "severity": "High",
+      "risk_score": 96.0,
+      "corroborated_by": [
+        "OWASP-ZAP",
+        "Semgrep"
+      ],
+      "scanner_count": 2,
+      "fix": "Use parameterized SQL bindings."
+    },
+    {
+      "id": "FUSED-001",
+      "component": "auth/session.py",
+      "category": "session",
+      "title": "Session cookie missing HttpOnly/Secure.",
+      "severity": "Medium",
+      "risk_score": 50.0,
+      "corroborated_by": [
+        "Semgrep"
+      ],
+      "scanner_count": 1,
+      "fix": "Enable Secure, HttpOnly, SameSite=Lax."
+    },
+    {
+      "id": "FUSED-002",
+      "component": "edge-proxy/headers",
+      "category": "headers",
+      "title": "Missing Content Security Policy (CSP)",
+      "severity": "Medium",
+      "risk_score": 50.0,
+      "corroborated_by": [
+        "OWASP-ZAP"
+      ],
+      "scanner_count": 1,
+      "fix": "Add CSP middleware starting in Report-Only mode."
+    },
+    {
+      "id": "FUSED-003",
+      "component": "package-lock.json",
+      "category": "dependency",
+      "title": "ui-utils: Outdated frontend utility package",
+      "severity": "Low",
+      "risk_score": 25.0,
+      "corroborated_by": [
+        "Trivy"
+      ],
+      "scanner_count": 1,
+      "fix": "Upgrade to 2.4.1"
+    }
+  ]
+}
